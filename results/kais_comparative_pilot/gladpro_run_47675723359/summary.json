@@ -1,0 +1,29 @@
+{
+  "dataset": "BA-TYPE",
+  "epochs": 1,
+  "head": "71d1316afce43e9b34bc3261e2c225d391dd3606",
+  "metrics": {
+    "edge_auc": 0.665189784651477,
+    "global_edge_auc": 0.8378060601708911,
+    "global_node_auc": 0.6856455918685436,
+    "graph_auc": 0.5116666666666666,
+    "node_auc": 0.6147291219273858
+  },
+  "python": "3.10.22 (main, Oct  1 2026, 14:30:20) [GCC 13.3.0]",
+  "run_id": "47675723359",
+  "seed": 3407,
+  "splits": 1,
+  "status": "upstream code compatibility smoke only, not MCB comparison or headline reproduction",
+  "test": 200,
+  "test_anomalies": 20,
+  "torch": "1.12.0+cpu",
+  "train": 720,
+  "upstream_commit": "1f811b9a5b7292d925bf09aa0ab93a2038c3542c",
+  "split_hashes": {
+    "train": 720,
+    "test": 200,
+    "test_anomalies": 20,
+    "train_indices_hash": "544cef941e5de3f562ee27f37b51b8ae0256525b0cfd4e7a523f2b47627203ba",
+    "test_indices_hash": "dbb60b4e5e8c4b52b64ec7dd7d30ad06b92e3f064f16d25ee8b924ba3ce2dcb2"
+  }
+}
