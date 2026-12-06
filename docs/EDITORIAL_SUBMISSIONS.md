@@ -24,3 +24,9 @@ This log records author-reported editorial actions. It is separate from the repr
 ## Next editorial updates
 
 Record the KAIS manuscript identifier and journal acknowledgement when available. Append dated entries for editor assignment, revision requests, decisions, and resubmissions; do not rewrite historical events or infer progress from elapsed time.
+
+## Handling-editor feedback — 6 December 2026
+
+The corresponding author reported feedback from KAIS: the topic is interesting and relevant, but the comparative studies and recent references/baselines from TKDE, TKDD, KAIS, KDD and ICDM are insufficient. The supplied excerpt does not specify the formal decision, manuscript identifier or deadline. Status: **editorial feedback received; comparative audit initiated**.
+
+The [comparative audit and baseline selection](https://github.com/Fiutten/MouseClaimBench/tree/work/kais-comparative-audit-20261206/docs/kais_comparative_audit_20261206) record the targeted 2023–2026 screening (38 distinct records), code provenance and methodological risks, selection decisions, and bounded feasibility protocol. Phase 1/2 documentation is committed; no new experiments have been performed. Full evaluation and resubmission are not authorized. The submitted-preparation source and historical results remain unchanged.
