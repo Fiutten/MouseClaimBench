@@ -38,3 +38,7 @@ Four GitHub Actions experiments and the archive workflow succeeded. [Observed Ph
 ## Final comparative evaluation — 6 December 2026
 
 [Final report](kais_comparative_audit_20261206/FINAL_COMPARATIVE_REPORT.md): completed seven experimental GitHub Actions runs (nine jobs), including actual GLADPro graph benchmark and new-cohort sensitivity, with nine original artifacts permanently verified in Git. Symbolic engines tie on 140 synthetic test packages, targeted integrity witnesses and restricted counterfactuals; OPA/Shifty faster in evaluated implementation settings. GADTrans not executed (no license identified). **No-go for resubmission as a superior authorization architecture**, no independent expert validation. No manuscript change, submission, or inferred editorial decision. Archive run 47687311384, commit 02bb2f2104c30b251d8926ebff284fb511864d74.
+
+## JWS selection and benchmark-oriented manuscript revision — 6 December 2026
+
+Journal of Web Semantics selected as candidate for a benchmark-oriented revision. Title: MouseClaimBench: A Cross-Engine Benchmark for Integrity-Aware Scientific Claim Authorization. The local Elsevier source package was revised and compiled, with all comparative results and limitations retained. See [revision and exact artifact identities](JWS_REVISION_20261206.md). The revised package has not been uploaded to GitHub; local network access prevents direct transfer. No new submission, license assignment, formal KAIS decision, or independent validation is asserted. Historical sources and results unchanged.

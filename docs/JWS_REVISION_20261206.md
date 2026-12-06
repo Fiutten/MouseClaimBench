@@ -1,0 +1,17 @@
+# JWS benchmark-oriented revision — 2026-12-06
+
+Status: Journal of Web Semantics selected as next candidate; revised local manuscript built and verified; not submitted. Previous KAIS formal decision status must be confirmed. Official scope: https://shop.elsevier.com/journals/journal-of-web-semantics/1570-8268 . The journal explicitly covers benchmarking, semantic systems, knowledge graphs, provenance and scientific discovery; recent JWS example https://doi.org/10.1016/j.websem.2026.100886 . Direct journal Guide for Authors could not be retrieved, so final article type, length, fees and institutional agreement must be verified.
+
+Title: **MouseClaimBench: A Cross-Engine Benchmark for Integrity-Aware Scientific Claim Authorization**.
+
+Source provenance: exact KAIS manuscript blob 0023b7367b8c00d7533c4dfb0161dbdaf9d5df24 and bibliography c6ad65206aab233263b079023d0bdf4d54d4a921. Comparative snapshot 02bb2f2104c30b251d8926ebff284fb511864d74; final report 42052d0ff45842bb2ab71a1a7aba3d89bb72b0c7. No new experiments or modifications to historical sources, data or results. The local revision uses Elsevier elsarticle preprint, A4 11pt, native frontmatter and numeric bibliography. Title/abstract/RQs/contributions, related work, comparative evaluation, discussion, limitations, conclusions and availability updated. Eleven new references, 65 unique cited keys; four new comparative tables, 16 tables total and five original figures. Comparative outcomes preserved including ties among four declarative configurations, lower measured OPA/Shifty latency, validation-calibrated non-compensation and separate bounded GLADPro anomaly task; no general superiority claimed. GADTrans not executed. No independent expert validation. No resource reuse license found; author approval required before assigning one. AI assistance disclosed; coauthors must review.
+
+Local ZIP contains only main.tex, references.bib, elsarticle.cls, elsarticle-num.bst, figs/Fig1.pdf–Fig5.pdf. Fresh isolated compilation succeeded (pdfLaTeX, BibTeX, three subsequent pdfLaTeX passes), 51 A4 pages, abstract 169 words, 65 references all cited, 16 tables and 5 figures all referenced, no missing or duplicate labels/citations. One minor 2.44pt first-page output box warning; inspected first page and comparative tables, no visible clipping. Single-column length not final typeset length. Journal-specific guide compliance not guaranteed.
+
+## Local artifact identity
+- MouseClaimBench_JWS_submission.zip SHA-256: 2db74268520f981e9248231684168c7a91eac4b982af5b01d59273fd37fb3029
+- MouseClaimBench_JWS.pdf SHA-256: 21ca8a9b837898217132a466f0155c6f2442ffb8207132a879866667e38a0190
+- main.tex SHA-256: fb6c41ffeab9ba99ed69cbab22af643efff83274836cf96c7fc091e342b6160c ; Git blob identity cbdc6b269fab43649460350992fac57c5a971dc0
+- references.bib SHA-256: 8bea74d05641ccc33d5440994affb16a4b2d175dea3cf4581a22defd1c4a4d20 ; Git blob identity 2bab2931486494c61fe409b2f34f48173a67d48b
+
+**Synchronization boundary:** artifact environment cannot resolve github.com and the connector cannot read local file bytes. The exact revised source and ZIP were delivered locally; this commit records traceability only, not a remote upload or a verified JWS source tree. Historical KAIS manuscript and comparative results remain unchanged. The source ZIP is authoritative; when transferring it, check the hashes above. No license, editorial approval, or submission is inferred.
