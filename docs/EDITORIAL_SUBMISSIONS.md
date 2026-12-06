@@ -34,3 +34,7 @@ The [comparative audit and baseline selection](https://github.com/Fiutten/MouseC
 ## Comparative feasibility pilot — 6 December 2026
 
 Four GitHub Actions experiments and the archive workflow succeeded. [Observed Phase 3A report](kais_comparative_audit_20261206/phase3a_observed_report.md). All four policy configurations tie on 30 development cases and four paired trust controls; GLADPro compatibility smoke ran on upstream BA-TYPE only. Original artifacts permanently archived (commit e12952cb25f503066a6563989c56f238ed075ff1). No manuscript alteration, full experiment, resubmission or new editorial decision. B3/B6 HOLD; independent corpus and explanation-witness mapping needed.
+
+## Final comparative evaluation — 6 December 2026
+
+[Final report](kais_comparative_audit_20261206/FINAL_COMPARATIVE_REPORT.md): completed seven experimental GitHub Actions runs (nine jobs), including actual GLADPro graph benchmark and new-cohort sensitivity, with nine original artifacts permanently verified in Git. Symbolic engines tie on 140 synthetic test packages, targeted integrity witnesses and restricted counterfactuals; OPA/Shifty faster in evaluated implementation settings. GADTrans not executed (no license identified). **No-go for resubmission as a superior authorization architecture**, no independent expert validation. No manuscript change, submission, or inferred editorial decision. Archive run 47687311384, commit 02bb2f2104c30b251d8926ebff284fb511864d74.
