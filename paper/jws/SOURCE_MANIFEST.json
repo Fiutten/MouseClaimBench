@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-06",
+  "source_zip_sha256": "af831e7b77d30971cc3104456890e8a8865cd5aa1dd41d86bcc3b5872fcc27a7",
+  "pdf_sha256": "7eca9c6fb753025b5125350c2ef557a2e8c92ff4d0f151b75b3f1263c2e4e3e0",
+  "members": [
+    {
+      "path": "main.tex",
+      "git_blob": "d03d8c2e1825311628cdc109b54f5a6e6134f0e5",
+      "sha256": "ff6dddacada34ebb22e4fbd133ac445ac21120210f9fa6a70b39b7cabf364bca"
+    },
+    {
+      "path": "references.bib",
+      "git_blob": "2bab2931486494c61fe409b2f34f48173a67d48b",
+      "sha256": "8bea74d05641ccc33d5440994affb16a4b2d175dea3cf4581a22defd1c4a4d20"
+    },
+    {
+      "path": "elsarticle.cls",
+      "git_blob": "cf20bdff618262d43f67b260f04454a17e40dcb8",
+      "sha256": "23a341acd0e35c20148c836fc6e9251549aa45b059fc1750356ca2f3f11f3cb0"
+    },
+    {
+      "path": "elsarticle-num.bst",
+      "git_blob": "e43a1d0f603791c770e5e78331873856fa8fbee0",
+      "sha256": "f04dfa2f78d0198ab8e4055b609dc0b91bdb730743cbbd549d84270f20d11394"
+    },
+    {
+      "path": "figs/Fig1.pdf",
+      "git_blob": "da90484806946d5d88571fcf07b1f8adc0439eb8",
+      "sha256": "faac5e40617f6b891bfd95d88f9f043b8bacae629c71dafb9277b912b90047af"
+    },
+    {
+      "path": "figs/Fig2.pdf",
+      "git_blob": "b31fd85a49435904f756a470fcf4c7002168fb9d",
+      "sha256": "121240618ab8421c6bfa0eed045faf6dcff543c87166e427a852b80d7f12f8d7"
+    },
+    {
+      "path": "figs/Fig3.pdf",
+      "git_blob": "1bc71d96282efcb864514a756f448eb6348032a5",
+      "sha256": "eda174e80a2b45dd817c5bbab1e9ad737e4f120c996dea30aa68627ae2336469"
+    },
+    {
+      "path": "figs/Fig4.pdf",
+      "git_blob": "e065b1c589ff742faa9d33ac542be855cc09b2a3",
+      "sha256": "1e44d59bfa55660ab19af4ade31e9317a25cdfe5d603d1b673751128ad7487a8"
+    },
+    {
+      "path": "figs/Fig5.pdf",
+      "git_blob": "74a529959963246ad11aa3bbd361893050b9b7f9",
+      "sha256": "a892a101e1057fc09da412cc4de4cd854f9cc4c884a062f62f240a81c711b7e7"
+    }
+  ],
+  "compile": {
+    "pages": 51,
+    "bib_entries": 65,
+    "cited_keys": 65,
+    "unique_labels": 68,
+    "tables": 16,
+    "figures": 5,
+    "unresolved_citations_or_references": 0,
+    "warnings": [
+      "Overfull hbox (2.43333pt) in output",
+      "Underfull hbox badness 1496 and 1577 in paragraph lines 484–491"
+    ]
+  },
+  "status": "author review; not submitted"
+}

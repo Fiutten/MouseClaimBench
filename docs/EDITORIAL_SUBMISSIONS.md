@@ -42,3 +42,7 @@ Four GitHub Actions experiments and the archive workflow succeeded. [Observed Ph
 ## JWS selection and benchmark-oriented manuscript revision — 6 December 2026
 
 Journal of Web Semantics selected as candidate for a benchmark-oriented revision. Title: MouseClaimBench: A Cross-Engine Benchmark for Integrity-Aware Scientific Claim Authorization. The local Elsevier source package was revised and compiled, with all comparative results and limitations retained. See [revision and exact artifact identities](JWS_REVISION_20261206.md). The revised package has not been uploaded to GitHub; local network access prevents direct transfer. No new submission, license assignment, formal KAIS decision, or independent validation is asserted. Historical sources and results unchanged.
+
+### JWS final preflight — 6 December 2026
+
+Exact revised sources are now synchronized at paper/jws on the JWS branch, with a SHA-256/Git blob manifest. AI disclosure updated; no scientific changes. Standard URJC Elsevier agreement covers hybrid titles only; JWS OA funding unconfirmed. Journal-specific guide, rights-holder licensing approval, coauthor review and formal KAIS closure remain required. No submission or payment made.

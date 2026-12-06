@@ -1,0 +1,5 @@
+- A cross-engine benchmark specifies claim-conditioned evidence and integrity rules.
+- Four policy configurations agree on all 140 held-out synthetic packages.
+- All four recover 71 targeted integrity witnesses in the comparative test.
+- A validation-calibrated score selects a non-compensatory decision rule.
+- Cross-engine latency and learned anomaly detection reveal distinct trade-offs.
