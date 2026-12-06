@@ -9,3 +9,7 @@ The exact nine compilable source files are identified by [SOURCE_MANIFEST.json](
 - [Licensing proposal](../../docs/JWS_LICENSE_PROPOSAL.md) is not a license grant. No license committed at repository root; rights-holder approval outstanding. No DOI deposit, no third-party relicensing.
 - Prior KAIS decision was supplied as editor feedback excerpt only, not a complete formal decision; verify closed/withdrawn before submitting elsewhere. Original conflict/funding/CRediT statements inherited; confirm with all authors.
 - No new experimental runs; no modification to historical files; no submission or payment. Recommended status: technically ready for author review; conditional NO-GO for actual submission until these gates resolve. Do not append unverified statements of coauthor approval or exclusive submission to draft letter.
+
+## Update 7 December 2026
+
+See [editorial requirements audit](../../docs/JWS_EDITORIAL_REQUIREMENTS_20261207.md). Internal KAIS route closed at author instruction; formal publisher status unverified. Funding removed as internal blocker. JWS Q2 best JCR category, 31-page diagnostic in double-column vs 15–25 historical recommended range. Full proposal approved for circulation to coauthors, not submission; no source changes. The previous gates above are historical; actual submission requires confirmed terminal KAIS status, author/rights approval and current mandatory portal requirements.
