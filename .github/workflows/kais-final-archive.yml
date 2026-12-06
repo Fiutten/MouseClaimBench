@@ -1,0 +1,31 @@
+name: KAIS final evidence archival and group bootstrap
+on:
+  push:
+    branches: [work/kais-comparative-audit-20261206]
+    paths: ['.github/workflows/kais-final-archive.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Verify completed original result archives and group bootstrap
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 experiments/kais_final/archive_final.py
+      - name: Commit only verified archives and observed summaries
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/work/kais-comparative-audit-20261206
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f results/kais_comparative_final/raw_archives/*.zip results/kais_comparative_final/observed/*.json
+          test "$(git diff --cached --name-only | wc -l)" -eq 17
+          if git diff --cached --name-only | grep -v '^results/kais_comparative_final/'; then exit 1; fi
+          git commit -m "results(kais): preserve eight original final run archives and group bootstrap"
+          git push origin HEAD:refs/heads/work/kais-comparative-audit-20261206
+          echo "FINAL_ARCHIVE_COMMIT $(git rev-parse HEAD)"
