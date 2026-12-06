@@ -1,0 +1,138 @@
+[
+  {
+    "case": "00-clean",
+    "shifty_exact": true
+  },
+  {
+    "case": "00-domain",
+    "shifty_exact": true
+  },
+  {
+    "case": "00-integrity",
+    "shifty_exact": true
+  },
+  {
+    "case": "01-clean",
+    "shifty_exact": true
+  },
+  {
+    "case": "01-domain",
+    "shifty_exact": true
+  },
+  {
+    "case": "01-integrity",
+    "shifty_exact": true
+  },
+  {
+    "case": "02-clean",
+    "shifty_exact": true
+  },
+  {
+    "case": "02-domain",
+    "shifty_exact": true
+  },
+  {
+    "case": "02-integrity",
+    "shifty_exact": true
+  },
+  {
+    "case": "03-clean",
+    "shifty_exact": true
+  },
+  {
+    "case": "03-domain",
+    "shifty_exact": true
+  },
+  {
+    "case": "03-integrity",
+    "shifty_exact": true
+  },
+  {
+    "case": "04-clean",
+    "shifty_exact": true
+  },
+  {
+    "case": "04-domain",
+    "shifty_exact": true
+  },
+  {
+    "case": "04-integrity",
+    "shifty_exact": true
+  },
+  {
+    "case": "05-clean",
+    "shifty_exact": true
+  },
+  {
+    "case": "05-domain",
+    "shifty_exact": true
+  },
+  {
+    "case": "05-integrity",
+    "shifty_exact": true
+  },
+  {
+    "case": "06-clean",
+    "shifty_exact": true
+  },
+  {
+    "case": "06-domain",
+    "shifty_exact": true
+  },
+  {
+    "case": "06-integrity",
+    "shifty_exact": true
+  },
+  {
+    "case": "07-clean",
+    "shifty_exact": true
+  },
+  {
+    "case": "07-domain",
+    "shifty_exact": true
+  },
+  {
+    "case": "07-integrity",
+    "shifty_exact": true
+  },
+  {
+    "case": "08-clean",
+    "shifty_exact": true
+  },
+  {
+    "case": "08-domain",
+    "shifty_exact": true
+  },
+  {
+    "case": "08-integrity",
+    "shifty_exact": true
+  },
+  {
+    "case": "09-clean",
+    "shifty_exact": true
+  },
+  {
+    "case": "09-domain",
+    "shifty_exact": true
+  },
+  {
+    "case": "09-integrity",
+    "shifty_exact": true
+  },
+  {
+    "case": "trust-content-and-hash-legitimate",
+    "shifty_exact": true
+  },
+  {
+    "case": "trust-content-and-hash-forged",
+    "shifty_exact": true
+  },
+  {
+    "case": "trust-independence-metadata-legitimate",
+    "shifty_exact": true
+  },
+  {
+    "case": "trust-independence-metadata-forged",
+    "shifty_exact": true
+  }
+]

@@ -1,0 +1,29 @@
+{
+  "development": {
+    "authorized": 10,
+    "errors": 0,
+    "exact": 30,
+    "false_authorization": 0,
+    "false_refusal": 0,
+    "n": 30
+  },
+  "fixture_hashes": {
+    "authored_oracle.json": "ff4f7fc0b01ca97c403787a2fd89dcfd01399c90a8696f23cf65e11e809ee6fe",
+    "inputs.json": "6f53a2ba686b2ce0cad9ef0746a6af1766ccc6a4470609961d38be96ae4f07ad"
+  },
+  "head": "8bb1b4018a13d09260bc58ccc48504f43332132d",
+  "run_id": "47675915997",
+  "scope": "same B1 shapes and raw RDF representation, different engine; no evidence-witness/repair or performance claim",
+  "shared_rules": 25,
+  "shifty": "0.7.0a3",
+  "trust_boundary": {
+    "authorized": 4,
+    "errors": 0,
+    "exact": 4,
+    "false_authorization": 0,
+    "false_refusal": 0,
+    "n": 4
+  },
+  "upstream_commit": "84bd22183c33481a1d36fcf2ab68390986a5be7c",
+  "upstream_demo_pass": true
+}

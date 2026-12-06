@@ -1,0 +1,34 @@
+name: KAIS comparative pilot - archive verified results
+on:
+  push:
+    branches:
+      - work/kais-comparative-audit-20261206
+    paths:
+      - '.github/workflows/kais-archive-pilot.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: read
+jobs:
+  archive:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Download exact artifacts and validate SHA256
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 experiments/kais_archive_pilot/archive.py
+      - name: Commit only verified raw archives
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = refs/heads/work/kais-comparative-audit-20261206
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f results/kais_comparative_pilot/raw_archives/*.zip
+          git diff --cached --name-only
+          test "$(git diff --cached --name-only | wc -l)" -eq 4
+          if git diff --cached --name-only | grep -v '^results/kais_comparative_pilot/raw_archives/'; then exit 1; fi
+          git commit -m "results(kais): archive four SHA-verified original CI result ZIPs"
+          git push origin HEAD:refs/heads/work/kais-comparative-audit-20261206
+          echo "ARCHIVE_COMMIT $(git rev-parse HEAD)"

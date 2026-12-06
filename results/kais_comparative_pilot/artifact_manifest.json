@@ -1,0 +1,34 @@
+[
+  {
+    "name": "opa",
+    "run_id": 47675130659,
+    "artifact_id": 15998303417,
+    "sha256": "ad501674e4ed958871a1b1a5646740e97dfa6bfbcbf0fe55b1f9fc3611a9307c",
+    "bytes": 24166,
+    "archive": "opa-47675130659.zip"
+  },
+  {
+    "name": "shacl",
+    "run_id": 47675485687,
+    "artifact_id": 15999021020,
+    "sha256": "f8cf4f5497947d621df84b67c746256aed81e07d07ccdaeafe5b52777aee28b1",
+    "bytes": 16874,
+    "archive": "shacl-47675485687.zip"
+  },
+  {
+    "name": "gladpro",
+    "run_id": 47675723359,
+    "artifact_id": 15998459277,
+    "sha256": "be1e9134a47a6807b697adf961e43f9859d81334ee51bb33a73610744aa76e8c",
+    "bytes": 2783,
+    "archive": "gladpro-47675723359.zip"
+  },
+  {
+    "name": "shifty",
+    "run_id": 47675915997,
+    "artifact_id": 15998157884,
+    "sha256": "33b724f301a09b729fc9d629954d9b3590ec2a404181d8935bfa0654c4c323a3",
+    "bytes": 17101,
+    "archive": "shifty-47675915997.zip"
+  }
+]
