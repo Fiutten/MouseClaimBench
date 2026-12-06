@@ -1,0 +1,49 @@
+name: KAIS final matched witness benchmark
+on:
+  push:
+    branches: [work/kais-comparative-audit-20261206]
+    paths: ['experiments/kais_final/witness.py', 'experiments/kais_final/witness.rego', '.github/workflows/kais-final-witness.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  witness:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.12'
+      - name: Install pinned engines
+        run: |
+          set -euo pipefail
+          mkdir -p results/kais_comparative_final/witness
+          python -m pip install -e '.[full-authorization]'
+          python -m pip install -r requirements-standards-lock.txt scikit-learn==1.5.2
+          wheel=pyshifty-0.7.0a3-cp39-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl
+          curl -fsSL "https://github.com/gtfierro/shifty/releases/download/v0.7.0-alpha.3/$wheel" -o "$RUNNER_TEMP/$wheel"
+          echo "a2985517873ffaef143fe75ee657248b90802fe94add83730aad7ba87108f2f1  $RUNNER_TEMP/$wheel" | sha256sum -c -
+          python -m pip install --no-deps "$RUNNER_TEMP/$wheel"
+          mkdir -p "$RUNNER_TEMP/opa"
+          cd "$RUNNER_TEMP/opa"
+          base=https://github.com/open-policy-agent/opa/releases/download/v1.4.2
+          curl -fsSL "$base/opa_linux_amd64_static" -o opa_linux_amd64_static
+          curl -fsSL "$base/opa_linux_amd64_static.sha256" -o opa_linux_amd64_static.sha256
+          sha256sum -c opa_linux_amd64_static.sha256
+          cp opa_linux_amd64_static opa
+          chmod +x opa
+          echo "$RUNNER_TEMP/opa" >> "$GITHUB_PATH"
+          cd "$GITHUB_WORKSPACE"
+          pip freeze > results/kais_comparative_final/witness/pip-freeze.txt
+      - name: Evaluate matched integrity witnesses
+        run: python experiments/kais_final/witness.py
+      - name: Preserve outputs
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: kais-final-witness-${{ github.run_id }}
+          path: results/kais_comparative_final/witness/
+          retention-days: 30

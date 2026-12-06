@@ -2,7 +2,7 @@ name: KAIS final grouped policy benchmark
 on:
   push:
     branches: [work/kais-comparative-audit-20261206]
-    paths: ['experiments/kais_final/**', '.github/workflows/kais-final-policy.yml']
+    paths: ['experiments/kais_final/corpus.py', 'experiments/kais_final/policy.py']
   workflow_dispatch:
 permissions:
   contents: read
