@@ -86,7 +86,10 @@ def main():
             summaries[e["name"]]=s
             write(SUM/(e["name"]+".json"),s)
             if "final-graph-" in e["name"]:preds["initial"].extend(read_member(z,"predictions.json"))
-            if "final-sensitivity-" in e["name"]:preds["sensitivity"].extend(read_member(z,"predictions.json"))
+            if "final-sensitivity-" in e["name"]:
+                for row in read_member(z,"predictions.json"):
+                    assert row.get("seed",s["seed"])==s["seed"]
+                    preds["sensitivity"].append(dict(row,seed=s["seed"]))
         print("FINAL_ARCHIVE_VERIFIED",path,e["sha256"],e["bytes"],flush=True)
     # Exact same initial inputs and oracle in all applicable experiments.
     primary=[s for name,s in summaries.items() if any(k in name for k in ("final-policy-","final-graph-","final-witness-"))]

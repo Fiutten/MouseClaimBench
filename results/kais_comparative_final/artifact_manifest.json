@@ -62,5 +62,13 @@
     "archive": "kais-final-sensitivity-3409-47686461976.zip",
     "sha256": "a35d9096949e65922e1e8c982e4a8df7346e2dec44632456f02d1faaa93650cf",
     "bytes": 525113
+  },
+  {
+    "run_id": 47686585644,
+    "artifact_id": 16003174263,
+    "name": "kais-final-efficiency-47686585644",
+    "archive": "kais-final-efficiency-47686585644.zip",
+    "sha256": "4283d5818e03b91216a9f057063f9b3e42ee21a972d8702477405664b99232ab",
+    "bytes": 166766
   }
 ]
