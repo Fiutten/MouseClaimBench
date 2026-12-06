@@ -1,0 +1,138 @@
+[
+  {
+    "case": "00-clean",
+    "shacl_exact": true
+  },
+  {
+    "case": "00-domain",
+    "shacl_exact": true
+  },
+  {
+    "case": "00-integrity",
+    "shacl_exact": true
+  },
+  {
+    "case": "01-clean",
+    "shacl_exact": true
+  },
+  {
+    "case": "01-domain",
+    "shacl_exact": true
+  },
+  {
+    "case": "01-integrity",
+    "shacl_exact": true
+  },
+  {
+    "case": "02-clean",
+    "shacl_exact": true
+  },
+  {
+    "case": "02-domain",
+    "shacl_exact": true
+  },
+  {
+    "case": "02-integrity",
+    "shacl_exact": true
+  },
+  {
+    "case": "03-clean",
+    "shacl_exact": true
+  },
+  {
+    "case": "03-domain",
+    "shacl_exact": true
+  },
+  {
+    "case": "03-integrity",
+    "shacl_exact": true
+  },
+  {
+    "case": "04-clean",
+    "shacl_exact": true
+  },
+  {
+    "case": "04-domain",
+    "shacl_exact": true
+  },
+  {
+    "case": "04-integrity",
+    "shacl_exact": true
+  },
+  {
+    "case": "05-clean",
+    "shacl_exact": true
+  },
+  {
+    "case": "05-domain",
+    "shacl_exact": true
+  },
+  {
+    "case": "05-integrity",
+    "shacl_exact": true
+  },
+  {
+    "case": "06-clean",
+    "shacl_exact": true
+  },
+  {
+    "case": "06-domain",
+    "shacl_exact": true
+  },
+  {
+    "case": "06-integrity",
+    "shacl_exact": true
+  },
+  {
+    "case": "07-clean",
+    "shacl_exact": true
+  },
+  {
+    "case": "07-domain",
+    "shacl_exact": true
+  },
+  {
+    "case": "07-integrity",
+    "shacl_exact": true
+  },
+  {
+    "case": "08-clean",
+    "shacl_exact": true
+  },
+  {
+    "case": "08-domain",
+    "shacl_exact": true
+  },
+  {
+    "case": "08-integrity",
+    "shacl_exact": true
+  },
+  {
+    "case": "09-clean",
+    "shacl_exact": true
+  },
+  {
+    "case": "09-domain",
+    "shacl_exact": true
+  },
+  {
+    "case": "09-integrity",
+    "shacl_exact": true
+  },
+  {
+    "case": "trust-content-and-hash-legitimate",
+    "shacl_exact": true
+  },
+  {
+    "case": "trust-content-and-hash-forged",
+    "shacl_exact": true
+  },
+  {
+    "case": "trust-independence-metadata-legitimate",
+    "shacl_exact": true
+  },
+  {
+    "case": "trust-independence-metadata-forged",
+    "shacl_exact": true
+  }
+]

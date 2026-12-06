@@ -1,0 +1,59 @@
+name: KAIS comparative pilot - GLADPro upstream smoke
+on:
+  push:
+    branches:
+      - work/kais-comparative-audit-20261206
+    paths:
+      - '.github/workflows/kais-gladpro-smoke.yml'
+      - 'experiments/kais_gladpro_smoke/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  gladpro-smoke:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065
+        with:
+          python-version: '3.10'
+      - name: Fetch and verify pinned upstream source
+        run: |
+          set -euo pipefail
+          mkdir -p results/kais_comparative_pilot/gladpro_smoke
+          git clone --no-checkout https://github.com/ZhenyuYangMQ/GLADPro.git "$RUNNER_TEMP/GLADPro"
+          git -C "$RUNNER_TEMP/GLADPro" checkout --detach 1f811b9a5b7292d925bf09aa0ab93a2038c3542c
+          test "$(git -C "$RUNNER_TEMP/GLADPro" rev-parse HEAD)" = 1f811b9a5b7292d925bf09aa0ab93a2038c3542c
+          cp "$RUNNER_TEMP/GLADPro/LICENSE" results/kais_comparative_pilot/gladpro_smoke/UPSTREAM_LICENSE.txt
+          sha256sum "$RUNNER_TEMP/GLADPro/data/BA-TYPE/processed/data.pt" > results/kais_comparative_pilot/gladpro_smoke/data-hash.txt
+      - name: Install original-version CPU dependencies
+        run: |
+          set -euo pipefail
+          python -m pip install 'numpy==1.22.3' 'scipy==1.8.0' 'scikit-learn==1.1.1' 'networkx==2.8.4' 'matplotlib==3.7.5'
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu 'torch==1.12.0+cpu'
+          python -m pip install --no-index --find-links https://data.pyg.org/whl/torch-1.12.0+cpu.html 'torch_scatter==2.1.0' 'torch_sparse==0.6.16'
+          python -m pip install 'torch-geometric==2.2.0'
+          python -m pip freeze > results/kais_comparative_pilot/gladpro_smoke/pip-freeze.txt
+      - name: Execute one prespecified CPU epoch on upstream BA-TYPE
+        env:
+          CUDA_VISIBLE_DEVICES: ''
+          MPLBACKEND: Agg
+          OMP_NUM_THREADS: '2'
+          MKL_NUM_THREADS: '2'
+        run: |
+          set -euo pipefail
+          export GLADPRO_OUT="$GITHUB_WORKSPACE/results/kais_comparative_pilot/gladpro_smoke/summary.json"
+          cd "$RUNNER_TEMP/GLADPro"
+          python "$GITHUB_WORKSPACE/experiments/kais_gladpro_smoke/run.py" --dataset BA-TYPE --n_split 1 --epochs 1 --n_prot 3 --hidden_dim 128 --out_dim 64 --regular 500 --seed 3407 --nofilter 2>&1 | tee "$GITHUB_WORKSPACE/results/kais_comparative_pilot/gladpro_smoke/smoke.log"
+          git diff --exit-code
+      - name: Preserve outputs and failures
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: kais-gladpro-smoke-${{ github.run_id }}
+          path: results/kais_comparative_pilot/gladpro_smoke/
+          if-no-files-found: warn
+          retention-days: 30

@@ -1,0 +1,42 @@
+{
+  "development": {
+    "authorized": 10,
+    "errors": 0,
+    "exact": 30,
+    "false_authorization": 0,
+    "false_refusal": 0,
+    "n": 30
+  },
+  "fixture_hashes": {
+    "authored_oracle.json": "ff4f7fc0b01ca97c403787a2fd89dcfd01399c90a8696f23cf65e11e809ee6fe",
+    "inputs.json": "6f53a2ba686b2ce0cad9ef0746a6af1766ccc6a4470609961d38be96ae4f07ad"
+  },
+  "head": "e764d9a811d177f480f968bc012d5940b32b54e3",
+  "integrity_categories": [
+    "artifact_hash_mismatch",
+    "attestation_block_status_mismatch",
+    "contradictory_attestation",
+    "duplicate_artifact_id",
+    "duplicate_block_lineage",
+    "duplicate_independent_artifact",
+    "missing_block_attestation",
+    "missing_block_lineage",
+    "overlapping_independent_cohorts",
+    "profile_identity_mismatch",
+    "provenance_cycle",
+    "unknown_block_reference",
+    "unknown_provenance_reference"
+  ],
+  "rules": 25,
+  "run_id": "47675485687",
+  "scope": "normalized structural category/block, domain block, integrity category; no artifact-level witness equivalence or performance claim",
+  "status": "development-only independent RDF representation and policy; shared pySHACL engine with MCB structural gate",
+  "trust_boundary": {
+    "authorized": 4,
+    "errors": 0,
+    "exact": 4,
+    "false_authorization": 0,
+    "false_refusal": 0,
+    "n": 4
+  }
+}
