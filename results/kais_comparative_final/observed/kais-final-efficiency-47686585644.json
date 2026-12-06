@@ -1,0 +1,128 @@
+{
+  "engines": {
+    "mcb": {
+      "baseline_tree_rss_bytes": 66555904,
+      "engine": "mcb",
+      "exact": 72,
+      "first_call_seconds": 0.3553334640000685,
+      "n": 72,
+      "peak_sampled_tree_rss_bytes": 89985024,
+      "sample_interval_seconds": 0.02,
+      "setup_seconds": 0.3523665230000006,
+      "sizes": {
+        "0": {
+          "max_artifacts": 24,
+          "median_seconds": 0.33233474000007845,
+          "min_artifacts": 3,
+          "n": 24
+        },
+        "100": {
+          "max_artifacts": 124,
+          "median_seconds": 0.3437996180000482,
+          "min_artifacts": 103,
+          "n": 24
+        },
+        "25": {
+          "max_artifacts": 49,
+          "median_seconds": 0.31534819300009076,
+          "min_artifacts": 28,
+          "n": 24
+        }
+      }
+    },
+    "opa": {
+      "baseline_tree_rss_bytes": 72933376,
+      "engine": "opa",
+      "exact": 72,
+      "first_call_seconds": 0.00264927200009879,
+      "n": 72,
+      "peak_sampled_tree_rss_bytes": 77561856,
+      "sample_interval_seconds": 0.02,
+      "setup_seconds": 0.025951429999850006,
+      "sizes": {
+        "0": {
+          "max_artifacts": 24,
+          "median_seconds": 0.00284641350003767,
+          "min_artifacts": 3,
+          "n": 24
+        },
+        "100": {
+          "max_artifacts": 124,
+          "median_seconds": 0.024771741999984442,
+          "min_artifacts": 103,
+          "n": 24
+        },
+        "25": {
+          "max_artifacts": 49,
+          "median_seconds": 0.004985312500139116,
+          "min_artifacts": 28,
+          "n": 24
+        }
+      }
+    },
+    "shacl": {
+      "baseline_tree_rss_bytes": 44658688,
+      "engine": "shacl",
+      "exact": 72,
+      "first_call_seconds": 0.23696539100001246,
+      "n": 72,
+      "peak_sampled_tree_rss_bytes": 58064896,
+      "sample_interval_seconds": 0.02,
+      "setup_seconds": 0.11250582899992878,
+      "sizes": {
+        "0": {
+          "max_artifacts": 24,
+          "median_seconds": 0.28006675300002826,
+          "min_artifacts": 3,
+          "n": 24
+        },
+        "100": {
+          "max_artifacts": 124,
+          "median_seconds": 8.931445299499956,
+          "min_artifacts": 103,
+          "n": 24
+        },
+        "25": {
+          "max_artifacts": 49,
+          "median_seconds": 0.5538124840001046,
+          "min_artifacts": 28,
+          "n": 24
+        }
+      }
+    },
+    "shifty": {
+      "baseline_tree_rss_bytes": 51490816,
+      "engine": "shifty",
+      "exact": 72,
+      "first_call_seconds": 0.007983352000110244,
+      "n": 72,
+      "peak_sampled_tree_rss_bytes": 82718720,
+      "sample_interval_seconds": 0.02,
+      "setup_seconds": 0.1285029369998938,
+      "sizes": {
+        "0": {
+          "max_artifacts": 24,
+          "median_seconds": 0.010917492000089624,
+          "min_artifacts": 3,
+          "n": 24
+        },
+        "100": {
+          "max_artifacts": 124,
+          "median_seconds": 0.040397965999886765,
+          "min_artifacts": 103,
+          "n": 24
+        },
+        "25": {
+          "max_artifacts": 49,
+          "median_seconds": 0.015417447500112758,
+          "min_artifacts": 28,
+          "n": 24
+        }
+      }
+    }
+  },
+  "fixture_hash": "aec9221139ab911a6999f13b538d48accd315931a07e9329a1f5f00d6dd382a9",
+  "head": "9568bd568a6dc9b8d022be3d06d940a5f0683a0e",
+  "run_id": "47686585644",
+  "scope": "single runner; two randomized passes; same normalized result, native work differs; OPA persistent HTTP; cold first call after setup; sampled summed RSS includes subprocess/shared pages; no optimal engine complexity claim"
+}

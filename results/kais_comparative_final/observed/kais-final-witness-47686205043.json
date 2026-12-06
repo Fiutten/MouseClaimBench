@@ -1,0 +1,44 @@
+{
+  "engines": {
+    "mcb": {
+      "category_exact": 60,
+      "errors": 0,
+      "median_seconds": 0.2886533460000038,
+      "repeated_calls": 120,
+      "target_hits": 71,
+      "targets": 71
+    },
+    "opa": {
+      "category_exact": 60,
+      "errors": 0,
+      "median_seconds": 0.0023665909999976975,
+      "repeated_calls": 120,
+      "target_hits": 71,
+      "targets": 71
+    },
+    "shacl": {
+      "category_exact": 60,
+      "errors": 0,
+      "median_seconds": 0.19165291649999006,
+      "repeated_calls": 120,
+      "target_hits": 71,
+      "targets": 71
+    },
+    "shifty": {
+      "category_exact": 60,
+      "errors": 0,
+      "median_seconds": 0.008808878000010623,
+      "repeated_calls": 120,
+      "target_hits": 71,
+      "targets": 71
+    }
+  },
+  "hashes": {
+    "inputs.json": "e7d6db2e042d2865703133e314817e1f2fb163358376a61d2b1bba8725e5adc9",
+    "oracle.json": "5c781987ce7345cea619d7ceb6b9a5d9eceb99afdf763cbc4f50337ab1d005fb"
+  },
+  "head": "c862514b6c9503034c9508b7b582a4c7ce8e7874",
+  "n": 60,
+  "run_id": "47686205043",
+  "scope": "affected entity target recall on authored integrity mutations; not complete proof/repair correctness; target set not exhaustive; timings include different output contracts (MCB all gates, OPA all gates, RDF engines integrity-only) so no speed ranking"
+}

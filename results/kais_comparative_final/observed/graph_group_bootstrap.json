@@ -1,0 +1,108 @@
+{
+  "initial": {
+    "metrics": {
+      "ap": {
+        "group_bootstrap_95": [
+          0.710219062417884,
+          0.732664907299856
+        ],
+        "mean": 0.7223344966368398,
+        "seed_sd": 0.018846566427948463
+      },
+      "auc": {
+        "group_bootstrap_95": [
+          0.4872083333333333,
+          0.5035010416666668
+        ],
+        "mean": 0.49674999999999997,
+        "seed_sd": 0.028091090669463137
+      },
+      "balanced_accuracy": {
+        "group_bootstrap_95": [
+          0.49166666666666664,
+          0.5150208333333334
+        ],
+        "mean": 0.5025000000000001,
+        "seed_sd": 0.029474565306378993
+      }
+    },
+    "n_bootstrap": 1000,
+    "n_groups": 20,
+    "per_seed": {
+      "3407": {
+        "ap": 0.7086799876104776,
+        "auc": 0.486625,
+        "balanced_accuracy": 0.495
+      },
+      "3408": {
+        "ap": 0.714486641148395,
+        "auc": 0.475125,
+        "balanced_accuracy": 0.47750000000000004
+      },
+      "3409": {
+        "ap": 0.7438368611516467,
+        "auc": 0.5285,
+        "balanced_accuracy": 0.535
+      }
+    },
+    "scope": "descriptive percentile intervals resampling held-out parent groups jointly across fixed fitted seeds; conditional on synthetic corpus/model selection, not biological generalization",
+    "seeds": [
+      3407,
+      3408,
+      3409
+    ]
+  },
+  "sensitivity": {
+    "metrics": {
+      "ap": {
+        "group_bootstrap_95": [
+          0.7537359281960574,
+          0.7775506251338854
+        ],
+        "mean": 0.7540409877728885,
+        "seed_sd": 0.014888015409777737
+      },
+      "auc": {
+        "group_bootstrap_95": [
+          0.538040625,
+          0.578171875
+        ],
+        "mean": 0.5490416666666667,
+        "seed_sd": 0.03170428138806071
+      },
+      "balanced_accuracy": {
+        "group_bootstrap_95": [
+          0.52,
+          0.5683333333333334
+        ],
+        "mean": 0.5433333333333333,
+        "seed_sd": 0.04274439534410722
+      }
+    },
+    "n_bootstrap": 1000,
+    "n_groups": 20,
+    "per_seed": {
+      "3407": {
+        "ap": 0.7373494729041529,
+        "auc": 0.51575,
+        "balanced_accuracy": 0.515
+      },
+      "3408": {
+        "ap": 0.7659501707195775,
+        "auc": 0.578875,
+        "balanced_accuracy": 0.5925
+      },
+      "3409": {
+        "ap": 0.7588233196949353,
+        "auc": 0.5525,
+        "balanced_accuracy": 0.5225
+      }
+    },
+    "scope": "descriptive percentile intervals resampling held-out parent groups jointly across fixed fitted seeds; conditional on synthetic corpus/model selection, not biological generalization",
+    "seeds": [
+      3407,
+      3408,
+      3409
+    ]
+  }
+}

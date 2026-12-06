@@ -1,0 +1,38 @@
+{
+  "cases": 10,
+  "engines": {
+    "mcb": {
+      "errors": 0,
+      "exact_deficit_sets": 10,
+      "necessity_checks": 27,
+      "necessity_pass": 27,
+      "sufficient_repairs": 10
+    },
+    "opa": {
+      "errors": 0,
+      "exact_deficit_sets": 10,
+      "necessity_checks": 27,
+      "necessity_pass": 27,
+      "sufficient_repairs": 10
+    },
+    "shacl": {
+      "errors": 0,
+      "exact_deficit_sets": 10,
+      "necessity_checks": 27,
+      "necessity_pass": 27,
+      "sufficient_repairs": 10
+    },
+    "shifty": {
+      "errors": 0,
+      "exact_deficit_sets": 10,
+      "necessity_checks": 27,
+      "necessity_pass": 27,
+      "sufficient_repairs": 10
+    }
+  },
+  "expected_necessity": 27,
+  "fixture_hash": "49fc9c0c8e39c867325c432bc0d22ee2991fa4ed2aab3e4f3af48ebf5b83198d",
+  "head": "403ae964effb6681cc9f483fe40a232960d70e6e",
+  "run_id": "47686832158",
+  "scope": "controlled status restoration plus matching attestation; necessary per-block interventions, not globally minimal arbitrary repairs or biological validity"
+}

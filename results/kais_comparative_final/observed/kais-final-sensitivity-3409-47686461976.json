@@ -1,0 +1,59 @@
+{
+  "audit": {
+    "new_test_disjoint_from_old_groups": true,
+    "prior_test_signatures": 140,
+    "test_codes": [
+      "artifact_hash_mismatch",
+      "attestation_block_status_mismatch",
+      "contradictory_attestation",
+      "duplicate_artifact_id",
+      "duplicate_block_lineage",
+      "duplicate_independent_artifact",
+      "missing_block_attestation",
+      "missing_block_lineage",
+      "overlapping_independent_cohorts",
+      "profile_identity_mismatch",
+      "provenance_cycle",
+      "unknown_block_reference",
+      "unknown_provenance_reference"
+    ],
+    "test_excluded": 0,
+    "test_groups": 20,
+    "test_n": 140,
+    "train_normals": 120,
+    "val_excluded": 0,
+    "val_n": 140
+  },
+  "balanced_accuracy": 0.5225,
+  "f1": 0.608187134502924,
+  "false_authorization": 48,
+  "false_refusal": 19,
+  "hashes": {
+    "inputs.json": "114451a39b1dc1f3ea5834d6a34bed8f07ac7aadf1d2fd3ce6373873bffc5f4f",
+    "oracle.json": "23d0d3fbf61cf8798c728f0053a2cb626411b2bb98fbabc85a0cd0863bc65793"
+  },
+  "head": "13c4df9fbbed3bf14f12bad49dfbe2b0b003c197",
+  "precision": 0.7323943661971831,
+  "recall": 0.52,
+  "run_id": "47686461976",
+  "seed": 3409,
+  "selected": {
+    "config": {
+      "hidden_dim": 64,
+      "name": "small",
+      "out_dim": 32,
+      "regular": 50
+    },
+    "epoch": 50,
+    "train_loss": 1.639727028210958,
+    "val_ap": 0.744097383816223,
+    "val_auc": 0.547625
+  },
+  "status": "fresh-cohort post-hoc training-budget sensitivity, not published headline reproduction",
+  "test_anomaly": 100,
+  "test_ap": 0.7588233196949354,
+  "test_auc": 0.5525000000000001,
+  "test_clean": 40,
+  "threshold": -0.0013666393933817744,
+  "train_seconds": 240.525393247
+}

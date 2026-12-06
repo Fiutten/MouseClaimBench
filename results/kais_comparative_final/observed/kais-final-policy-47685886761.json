@@ -1,0 +1,87 @@
+{
+  "corpus_n": 700,
+  "engines": {
+    "mcb": {
+      "decision_exact": 140,
+      "deficit_micro_f1": 1.0,
+      "deficit_micro_p": 1.0,
+      "deficit_micro_r": 1.0,
+      "errors": 0,
+      "evaluated": 140,
+      "false_authorization": 0,
+      "false_refusal": 0,
+      "median_seconds": 0.2310413910000051,
+      "n": 140,
+      "normalized_exact": 140,
+      "p95_seconds": 0.9509188979999976
+    },
+    "opa": {
+      "decision_exact": 140,
+      "deficit_micro_f1": 1.0,
+      "deficit_micro_p": 1.0,
+      "deficit_micro_r": 1.0,
+      "errors": 0,
+      "evaluated": 140,
+      "false_authorization": 0,
+      "false_refusal": 0,
+      "median_seconds": 0.013864502499998821,
+      "n": 140,
+      "normalized_exact": 140,
+      "p95_seconds": 0.016932094000026154
+    },
+    "shacl": {
+      "decision_exact": 140,
+      "deficit_micro_f1": 1.0,
+      "deficit_micro_p": 1.0,
+      "deficit_micro_r": 1.0,
+      "errors": 0,
+      "evaluated": 140,
+      "false_authorization": 0,
+      "false_refusal": 0,
+      "median_seconds": 0.20867305599999497,
+      "n": 140,
+      "normalized_exact": 140,
+      "p95_seconds": 0.600954827999999
+    },
+    "shifty": {
+      "decision_exact": 140,
+      "deficit_micro_f1": 1.0,
+      "deficit_micro_p": 1.0,
+      "deficit_micro_r": 1.0,
+      "errors": 0,
+      "evaluated": 140,
+      "false_authorization": 0,
+      "false_refusal": 0,
+      "median_seconds": 0.009459957999993662,
+      "n": 140,
+      "normalized_exact": 140,
+      "p95_seconds": 0.027872560999981033
+    }
+  },
+  "hashes": {
+    "inputs.json": "e7d6db2e042d2865703133e314817e1f2fb163358376a61d2b1bba8725e5adc9",
+    "oracle.json": "5c781987ce7345cea619d7ceb6b9a5d9eceb99afdf763cbc4f50337ab1d005fb"
+  },
+  "head": "319fe9e54091d6dcbf70bd0926817bffac7f3fa8",
+  "run_id": "47685886761",
+  "scope": "author-generated grouped synthetic test; no independent expert review; timing single pass, CLI includes startup; not comparable optimized engine benchmarks; native witness probe is substring coverage, not fidelity superiority",
+  "score_calibrated": {
+    "false_authorization": 0,
+    "false_refusal": 0,
+    "n": 140
+  },
+  "score_fixed_90_false_authorization": 90,
+  "score_threshold": 1.0,
+  "score_veto": {
+    "false_authorization": 0,
+    "false_refusal": 0,
+    "n": 140
+  },
+  "test_groups": 20,
+  "test_n": 140,
+  "test_positive": 100,
+  "witness_probe": {
+    "covered": 68,
+    "expected": 68
+  }
+}
