@@ -1,0 +1,38 @@
+# KAIS editorial response: Phase 1 — targeted literature and comparator audit
+
+Date: 2026-12-06. Audit baseline: KAIS preparation branch commit 1417401be1f72734101d06eb85e150d344c8ae04. Author supplied handling-editor feedback: the topic is interesting and relevant, comparative studies are insufficient, and recent references/baselines from TKDE, TKDD, KAIS, KDD and ICDM are missing. No decision type or manuscript number was provided. Do not infer rejection or major revision.
+
+## Search and reproducibility scope
+
+Targeted, iterative web screening covering 2023–2026 inclusive (cutoff 2026-12-06). Focus: executable evidence authorization, graph quality/error detection, rule/constraint validation, graph-level anomaly detection, explanation and provenance. Indexed publisher abstracts, DOI, DBLP and institutional records were preferred, with code READMEs and selected entry points inspected through GitHub. Screening register: [screening.csv](screening.csv), 38 distinct retained/screened records (7 TKDE, 4 TKDD, 7 KAIS, 6 KDD, 4 ICDM, 10 additional venues). These are selected search hits, not all returned hits or all proceedings articles. No complete bibliographic database export, duplicate-screening count, second-reviewer review, or systematic-review claim. Full texts inaccessible for several papers; level of evidence is explicit per row. Do not cite papers from program-only entries as final publications. Dates use issue year when known, online year explicitly when ambiguous. Search strings in [search_log.md](search_log.md). All papers absent from the prepared 55-entry bibliography by inspected keys/title comparison; verify deduplication by DOI before integrating. Bibliography and manuscript not changed in phases 1–2.
+
+## The comparative deficiency is real
+
+Prepared manuscript compares families (Table 1, label tab:related-work-v2); independently implemented Python/ASP and pySHACL demonstrate profile-relative conformance, not superiority over alternative scientific methods. Domain-only/hash-only and ablations are internal controls. The 2,550 attacked packages are eight attack families composed over 10 claims, not 2,550 independently sampled populations. Existing compositional code evaluates DomainIntegrityAuthorizationSystem, not the canonical full three-gate system; distinguish these in new tests. The historical corpus derives expected outputs from its declared profile/mutation scheme: retain for regression, not independent confirmation of domain validity. The 20 coherent-forgery controls reveal unobservability without external trust anchor. No claim of robustness against adaptive attackers or biological truth.
+
+## Nearest work and implications
+
+- GLADPro (KDD 2025) uses graph-level anomaly scores and global prototypes; GADTrans (TKDE issue 2026, online 2025) uses graph relations and influential subgraphs. Compare against package-level detection in a *separate* empirical task. These methods do not return all policy violations by design; explainability metrics should only compare aligned observable witnesses, not declare absent functionality a failure on an unrelated task.
+- Shifty / Evidence-Carrying Validation (preprint 2026) returns positive evidence and failure witnesses; evidence completeness and explanation overhead are significant overlap. This is a more direct novelty threat than KG completion. Verify SHACL fragment and evidence API supported; no claim to independent scientific validity. Use same shape set and comparable focus node/constraint units.
+- Operationalizing and Automating Data Validation in Data Spaces (2025 online) uses graph-described policy checkers and UDF generation for compliance and traceability. It weakens novelty claims based merely on graph-based heterogeneous validation. Its execution model differs; direct port not authorized pending artifact/coverage review.
+- CHEKG, process-centric cyber threat mitigation, and scientific QA filtering (KAIS) contextualize domain engineering and evidence quality; they do not have the same input/output contract. TKDD neural-symbolic survey and link prediction work are contextual. GRiD learns rules for completing KGs, whereas MCB applies a declared versioned policy. Do not imply superiority over completion methods or use their published MRR/Hits@K as comparable metrics.
+- AVH requires recurring data history; GAD-MoRE/PREM score anomalous nodes; do not manufacture recurring batches or aggregate nodes to package labels solely to satisfy venue counts. ICDM 2026 DM565 is a watch item only, with no verified full text/proceedings DOI.
+- Knowledge Graph Quality Management and Deep Graph Anomaly Detection surveys ground the taxonomy; Fact Checking Knowledge Graphs grounds differences between truth/plausibility and policy authorization. The current review is not an exhaustive coverage guarantee.
+
+## Candidate code inspection (actual observed refs on 2026-12-06)
+
+| Project | Observed commit | License metadata | Inspection and risk |
+| --- | --- | --- | --- |
+| [GLADPro](https://github.com/ZhenyuYangMQ/GLADPro) | 1f811b9a5b7292d925bf09aa0ab93a2038c3542c | MIT | README Python 3.10, torch 1.12, CUDA 11.6.1, PyG 2.2. main.py blob 18f35b912b971e08f547d7b3dcacc455cc08d6a5: test AUC per epoch (74–88), final argmax of test-fold average AUC (approx. 200–214); explanation epoch also selected using global node AUC (approx. 178–199). Require validation-only selection/fixed training epochs and isolate test labels. |
+| [GADTrans](https://github.com/ZhenyuYangMQ/GADTrans) | 9adb9c8808b663aee0e74348c1bc2461c07a36c2 | GitHub license null | README Python 3.7.4, torch 1.4/CUDA 10.1; main.py blob 3a97e479632f0058b114ddb620998f85ee0b0227: supervised training labels, random split (62–83), uses auc_test at line 172 before calculating current test AUC (188), per-epoch test metrics, final argmax test F1 (approx. 244–261). Audit initialization/control flow and label flow; obtain license permission before copying/modifying or distributing. Do not assume findings establish errors in published article results. |
+| [Shifty](https://github.com/gtfierro/shifty) | 84bd22183c33481a1d36fcf2ab68390986a5be7c | BSD-3-Clause | README / python/README.md (blob 930facec16531bd53366ea8dd36660470c2c3f9a) documents PreparedValidator, EvidenceSession and partial bindings. SHACL Core and much of AF, verify SPARQL constraints/feature compatibility and API against pinned release. |
+| [GRiD](https://github.com/Haoxiang-Cheng/GRiD) | not pinned | GitHub license null | README confirms rule learning and KGC; not included for execution. |
+| [GAD-MoRE](https://github.com/zhaoxinyu2002/GAD-MoRE) | not pinned | MIT | README confirms cross-graph node reconstruction; reserve. |
+| [PREM](https://github.com/CampanulaBells/PREM-GAD) | not pinned | GitHub license null | README confirms node-level datasets; exclude experimental comparison. |
+| RobustFacts | no verified commit | unknown | Paper cites repo; README retrieval failed. No implementation availability asserted. |
+
+Public code != successful reproduction. No packages installed, experiments run, or source modified in this audit. Preserve original code commits and separately log compatibility/evaluation patches and their effect. Verify licensing at pinned revision (GitHub metadata alone is not legal permission).
+
+## Phase 1 verdict
+
+Targeted screening and documented prioritization complete for this iteration; full-text review of selected papers, official DOI metadata and exact source licenses remain gate items. No universal priority or comprehensive systematic search claim. Prioritization is not driven by journal quotas. Proceed to protocol selection; do not claim new comparative results.
