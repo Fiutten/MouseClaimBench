@@ -1,0 +1,28 @@
+6 December 2026
+
+Editors
+Journal of Web Semantics
+
+Subject: Submission of “MouseClaimBench: A Cross-Engine Benchmark for Integrity-Aware Scientific Claim Authorization”
+
+Dear Editors,
+
+We would like to submit our manuscript, “MouseClaimBench: A Cross-Engine Benchmark for Integrity-Aware Scientific Claim Authorization,” for consideration as a research article in the Journal of Web Semantics.
+
+MouseClaimBench addresses a semantic evaluation problem: whether a structured scientific evidence package satisfies the requirements of a bounded claim under an explicit, versioned policy. The benchmark combines a mouse-brain knowledge profile, typed evidence packages, RDF/PROV-O and JSON-LD representations, and reproducible policy-conformance protocols. Its scope is authorization under a declared specification, rather than scientific truth or a claim of superior reasoning algorithms.
+
+The comparative evaluation comprises 700 synthetic packages in 100 parent groups, with 140 group-disjoint test packages. The reference system, an independent OPA/Rego policy, and a SHACL-SPARQL translation executed by pySHACL and Shifty agree on all 140 decisions and normalized deficit sets. All four recover 71 targeted integrity witnesses and pass 27 restricted counterfactual necessity checks. A separate GLADPro anomaly-detection experiment and practical latency measurements expose the trade-offs between learned anomaly scoring and declarative policy execution.
+
+The historical contract and integrity tests, together with bounded DANDI and MICRONS applications, characterize the benchmark’s trust boundary. The comparative results show portability of the encoded policy, not independent scientific validation or general engine superiority. The public repository contains pinned sources, evaluation protocols and verified result archives; the explicit reuse licence is subject to rights-holder approval.
+
+The manuscript fits the journal’s scope in semantic technologies, knowledge-graph evaluation, provenance, benchmarking and auditable scientific applications. It emphasizes reusable evaluation protocols and transparent comparisons of distinct execution configurations.
+
+For transparency, the companion MouseBrainBench manuscript contributes a separate claim-aware validation framework for partial mouse-brain models. The five reused frozen result packages are retrospective authorization inputs, not independent validation. MouseClaimBench contributes the policy specification, integrity contracts and comparative benchmark. We appreciate your consideration of the manuscript.
+
+Sincerely,
+Alberto Fernández-Isabel
+Corresponding Author
+Data Science Laboratory
+Research Centre for Intelligent Information Technologies
+Rey Juan Carlos University
+alberto.fernandez.isabel@urjc.es
