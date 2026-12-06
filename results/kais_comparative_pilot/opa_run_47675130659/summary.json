@@ -1,0 +1,67 @@
+{
+  "agreement": 34,
+  "development": {
+    "mcb": {
+      "authorized": 10,
+      "errors": 0,
+      "exact": 30,
+      "false_authorization": 0,
+      "false_refusal": 0,
+      "n": 30
+    },
+    "opa": {
+      "authorized": 10,
+      "errors": 0,
+      "exact": 30,
+      "false_authorization": 0,
+      "false_refusal": 0,
+      "n": 30
+    }
+  },
+  "fixture_hashes": {
+    "authored_oracle.json": "ff4f7fc0b01ca97c403787a2fd89dcfd01399c90a8696f23cf65e11e809ee6fe",
+    "inputs.json": "6f53a2ba686b2ce0cad9ef0746a6af1766ccc6a4470609961d38be96ae4f07ad"
+  },
+  "head": "2ea716343d455372dfdb675ee672366d550d215b",
+  "integrity_codes_covered": [
+    "artifact_hash_mismatch",
+    "attestation_block_status_mismatch",
+    "contradictory_attestation",
+    "duplicate_artifact_id",
+    "duplicate_block_lineage",
+    "duplicate_independent_artifact",
+    "missing_block_attestation",
+    "missing_block_lineage",
+    "overlapping_independent_cohorts",
+    "profile_identity_mismatch",
+    "provenance_cycle",
+    "unknown_block_reference",
+    "unknown_provenance_reference"
+  ],
+  "opa_version": "Version: 1.4.2\nBuild Commit: 5e4582bb951f70641fe9ee85cc46245d079e5037\nBuild Timestamp: 2025-05-02T17:50:08Z\nBuild Hostname: \nGo Version: go1.24.2\nPlatform: linux/amd64\nRego Version: v1\nWebAssembly: unavailable\n",
+  "platform": "Linux-7.0.0-1018-aws-x86_64-with-glibc2.39",
+  "python": "3.12.16 (main, Oct 26 2026, 02:50:49) [GCC 13.3.0]",
+  "run_id": "47675130659",
+  "scope": "normalized structural category/block, domain block, integrity category; no witness equivalence, no performance claim",
+  "status": "development-only; no independent scientific validity or superiority claim",
+  "trust_boundary": {
+    "mcb": {
+      "authorized": 4,
+      "errors": 0,
+      "exact": 4,
+      "false_authorization": 0,
+      "false_refusal": 0,
+      "n": 4
+    },
+    "opa": {
+      "authorized": 4,
+      "errors": 0,
+      "exact": 4,
+      "false_authorization": 0,
+      "false_refusal": 0,
+      "n": 4
+    }
+  },
+  "truth_table_exact": 8,
+  "truth_table_n": 8
+}

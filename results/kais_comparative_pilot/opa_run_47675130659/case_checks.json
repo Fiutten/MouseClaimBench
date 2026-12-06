@@ -1,0 +1,172 @@
+[
+  {
+    "case": "00-clean",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "00-domain",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "00-integrity",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "01-clean",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "01-domain",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "01-integrity",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "02-clean",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "02-domain",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "02-integrity",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "03-clean",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "03-domain",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "03-integrity",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "04-clean",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "04-domain",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "04-integrity",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "05-clean",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "05-domain",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "05-integrity",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "06-clean",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "06-domain",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "06-integrity",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "07-clean",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "07-domain",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "07-integrity",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "08-clean",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "08-domain",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "08-integrity",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "09-clean",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "09-domain",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "09-integrity",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "trust-content-and-hash-legitimate",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "trust-content-and-hash-forged",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "trust-independence-metadata-legitimate",
+    "opa_exact": true,
+    "mcb_exact": true
+  },
+  {
+    "case": "trust-independence-metadata-forged",
+    "opa_exact": true,
+    "mcb_exact": true
+  }
+]
